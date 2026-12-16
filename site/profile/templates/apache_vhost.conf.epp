@@ -1,0 +1,12 @@
+<VirtualHost *:<%= $port %>>
+    ServerName <%= $servername %>
+    DocumentRoot <%= $docroot %>
+
+    <Directory <%= $docroot %>>
+        AllowOverride All
+        Require all granted
+    </Directory>
+
+    ErrorLog ${APACHE_LOG_DIR}/<%= $servername %>-error.log
+    CustomLog ${APACHE_LOG_DIR}/<%= $servername %>-access.log combined
+</VirtualHost>
