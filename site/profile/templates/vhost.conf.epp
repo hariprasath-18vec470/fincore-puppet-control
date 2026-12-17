@@ -1,0 +1,8 @@
+<%- | String $servername, Integer $port, String $docroot | -%>
+<VirtualHost *:<%= $port %>>
+  ServerName <%= $servername %>
+  DocumentRoot <%= $docroot %>
+  <Directory <%= $docroot %>>
+    Require all granted
+  </Directory>
+</VirtualHost>

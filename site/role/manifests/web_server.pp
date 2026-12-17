@@ -1,3 +1,4 @@
 class role::web_server {
-  include profile::apache
+  include profile::base
+  include profile::webserver
 }

@@ -1,0 +1,3 @@
+---
+profile::base::web_package: httpd
+profile::base::web_service: httpd

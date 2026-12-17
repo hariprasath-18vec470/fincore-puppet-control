@@ -1,0 +1,7 @@
+---
+profile::base::motd_message: "FinCore Systems - Managed by Puppet Enterprise"
+profile::webserver::vhosts:
+  fincore:
+    port: 80
+    docroot: /var/www/fincore
+    servername: fincore.internal
