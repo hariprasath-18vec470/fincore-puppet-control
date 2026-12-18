@@ -1,0 +1,5 @@
+---
+profile::base::motd_message: "FinCore Systems - DB Tier (db01)"
+profile::database::db_config:
+  port: 5432
+  max_connections: 200

@@ -5,3 +5,17 @@ profile::webserver::vhosts:
     port: 80
     docroot: /var/www/fincore
     servername: fincore.internal
+profile::base::firewall_ports:
+  - 22
+  - 80
+profile::database::db_config:
+  port: 5432
+  max_connections: 100
+profile::database::db_password: "ENC[PKCS7,REPLACE_WITH_EYAML_ENCRYPTED_SECRET_IF_GENERATED]"
+profile::base::firewall_ports:
+  - 22
+  - 80
+profile::database::db_config:
+  port: 5432
+  max_connections: 100
+profile::database::db_password: "ENC[PKCS7,REPLACE_WITH_EYAML_ENCRYPTED_SECRET_IF_GENERATED]"
